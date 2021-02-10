@@ -18,6 +18,8 @@ So that the neutral postion is 0V.
 
 Note: The refernce level of the Aio is 4.095V, not 5V! Like the classic Arduino Nano.
 
+**Note 2: The AiO has per default five regular buttons. With the analog input you can only use three regualr buttons, because you need one of the analog input pins used by button four or five. In this case you have to deaktivate the `#define FIVEBUTTONS`! **
+
 The rest is on you.
 
 Why? How?
@@ -26,4 +28,9 @@ In the admin menu you have to teach the TonUINO every voltage level and link it 
 Look in the Internet for a good analog input circuit/device/whatever and use it on your TonUNINO.
  
 ## Software integration
-In the Configuration.h you can 
+  
+In the Configuratiion.h you can find some `#defines` for the aktivation and configuration of the analog input.
+
+`#define ANALOG_INPUT  //activates the function`
+
+`#define ANALOG_INPUT_PIN A4 //pin used for the analog input levels`
