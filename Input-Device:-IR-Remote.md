@@ -20,3 +20,26 @@ You can find this remote controll all over the internet togheter with an IR reci
 The wirering is simple, you need 2.5-5.5V, GND and a digital Input.
 
 ![TSOP38238](https://github.com/marco-117/TonUINO/blob/develop-Version-BETA/Wiki/img/TSOP38238_pinout.png?raw=true)
+
+In the Configuratiion.h you can find some `#defines` for the aktivation and configuration of the IR Remote control.
+
+`#define IRREMOTE //activates the function`
+
+`#define IRREMOTE_PIN 6 //pin used for the ir receiver output`
+
+
+## Learning of IR Codes
+
+How do you teach your TonUINO wich button of your remote control does what?
+1. go into the admin menu via the three button combo or RFID Tag
+2. Navigat to the ir remote learning menu
+3. start the learning
+4. choose wich kind of control do you want to link to a button
+5. the TonUINO asks you to push the button
+6. if the button was succesfully recognize, the TonUINO tells you so and stores the ir code
+7. the button is now usable, even in the current learning
+8. if you are finish with the learning, push the pause button for long or if you have programmed it, press the ir or analog button for shut down. You will get beck to a higher menu or directly to the admin menu.
+9. if you dont want to do anything else in the admin menu, leav it with a long push on the pause or a programmed shut down button.
+10. after leaving the admin menu the ir codes are stored in the EEPROM and will be useable after reset
+
+Note: You dont have to link all commands with an button on your ir control, you also can link only one. 
