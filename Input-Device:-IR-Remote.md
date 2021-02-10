@@ -1,8 +1,8 @@
-Now you can controll your TonUINO with an IR Remote Control! Who cool is that!
+Now you can controll your TonUINO with an IR Remote Control! How cool is that!
 Okay we have the year 2021, and an IR Remote control would be cool in the 00s, now you need an "app" to get someone frome behind the stove....
 
-Anyways, this feature allows you to use every IR Remote control you want or have in youre houshold.
-You just need an IR Reciver.
+Anyways, this feature allows you to use every IR remote control you want or have in youre houshold.
+You just need an IR reciver.
 I recoment the TSOP38238.
 This one for example:
 
@@ -12,16 +12,16 @@ And if you need a remote control, this one fits very good:
 
 [Remote Control - BerryBase](https://www.berrybase.de/raspberry-pi-co/raspberry-pi/eingabegeraete/infrarot-fernbedienung-mit-17-tasten)
 
-You can find this remote controll all over the internet togheter with an IR reciver, but these recivers are not very good.
-
-### I use the [IRRemote Libary](https://github.com/Arduino-IRremote/Arduino-IRremote) in the Version 3.0.1. You have to install this Libary and Version in your Arduino IDE!
-###  
+You can find this remote control all over the internet togheter with an IR reciver, but these recivers are not very good.
 
 ## Wirering
 The wirering is simple, you need 2.5-5.5V, GND and a digital Input. Per default i use digital input 6.
 
 ![TSOP38238](https://github.com/marco-117/TonUINO/blob/develop-Version-BETA/Wiki/img/TSOP38238_pinout.png?raw=true)
 
+## Software integration
+**I use the [IRRemote Libary](https://github.com/Arduino-IRremote/Arduino-IRremote) in the Version 3.0.1. You have to install this Libary and Version in your Arduino IDE!**
+  
 In the Configuratiion.h you can find some `#defines` for the aktivation and configuration of the IR Remote control.
 
 `#define IRREMOTE //activates the function`
