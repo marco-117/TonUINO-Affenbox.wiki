@@ -16,6 +16,8 @@ What kind of analog input wirering do i need? Whatever you want!
 There is only one rule, the analog input needs an external pull down.
 So that the neutral postion is 0V.
 
+Note: The refernce level of the Aio is 4.095V, not 5V! Like the classic Arduino Nano.
+
 The rest is on you.
 
 Why? How?
@@ -24,3 +26,4 @@ In the admin menu you have to teach the TonUINO every voltage level and link it 
 Look in the Internet for a good analog input circuit/device/whatever and use it on your TonUNINO.
  
 ## Software integration
+In the Configuration.h you can 
