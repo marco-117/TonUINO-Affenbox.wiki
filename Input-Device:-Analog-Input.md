@@ -18,7 +18,7 @@ So that the neutral postion is 0V.
 
 Note: The refernce level of the Aio is 4.095V, not 5V! Like the classic Arduino Nano.
 
-**Note 2: The AiO has per default five regular buttons. With the analog input you can only use three regualr buttons, because you need one of the analog input pins used by button four or five. In this case you have to deaktivate the `#define FIVEBUTTONS`! **
+**Note 2: The AiO has per default five regular buttons. With the analog input you can only use three regular buttons, because you need one of the analog input pins used by button four or five. In this case you have to deaktivate the** `#define FIVEBUTTONS`**!**
 
 The rest is on you.
 
@@ -34,3 +34,5 @@ In the Configuratiion.h you can find some `#defines` for the aktivation and conf
 `#define ANALOG_INPUT  //activates the function`
 
 `#define ANALOG_INPUT_PIN A4 //pin used for the analog input levels`
+
+AiO users have to deaktivate `#define FIVEBUTTONS`!
