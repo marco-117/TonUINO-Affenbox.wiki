@@ -1,6 +1,3 @@
-## Feature: Puzzle Spiel
-
-
 Ein simples Spiel für den TonUINO, dass zwei zueinander gehörende Karten erwartet.
 
 HINWEIS: Die Sounds sollten in einem Ordner mit möglichst niedriger Nummer liegen, sonst kann es zu starker Verzögerung beim abspielen kommen.
