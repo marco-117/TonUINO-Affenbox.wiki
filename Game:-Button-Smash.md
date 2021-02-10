@@ -1,7 +1,3 @@
-## Feature: Button Smash
-
-
-
 Besonders kleine Kinder verstehen die Funktionen des TonUINO noch nicht so ganz und neigen dazu einfach alles aus zu probieren. Wild auf Knöpfe drücken oder wahllos Karten auflegen scheint ihnen besondere Freude zu bereiten.
 
 Um die Kinder nicht mit der Tastensperre zu frustrieren, weil nichts passiert, könnt ihr stattdessen das Button Smash Spiel verwenden.
