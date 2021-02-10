@@ -1,5 +1,3 @@
-# Track Memory on RFID
-
 in this Fork, the track memory is not in the EEPROM. The Software usees the RFID Tag to store the latest track for your audio books or albums.
 
 This brings some prosa and cons:
