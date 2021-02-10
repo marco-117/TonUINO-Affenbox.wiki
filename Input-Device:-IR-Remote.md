@@ -17,7 +17,8 @@ You can find this remote controll all over the internet togheter with an IR reci
 ### I use the [IRRemote Libary](https://github.com/Arduino-IRremote/Arduino-IRremote) in the Version 3.0.1. You have to install this Libary and Version in your Arduino IDE!
 ###  
 
-The wirering is simple, you need 2.5-5.5V, GND and a digital Input.
+## Wirering
+The wirering is simple, you need 2.5-5.5V, GND and a digital Input. Per default i use digital input 6.
 
 ![TSOP38238](https://github.com/marco-117/TonUINO/blob/develop-Version-BETA/Wiki/img/TSOP38238_pinout.png?raw=true)
 
