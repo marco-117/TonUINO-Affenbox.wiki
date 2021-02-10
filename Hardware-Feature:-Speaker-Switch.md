@@ -1,5 +1,3 @@
-## Feature: Speaker Switch
-
 If you use the AiO you can skip this text, because the AiO has the possibility to turn off the amplifier on the DFPlayer.
 
 **For every other TonUNIO:**
