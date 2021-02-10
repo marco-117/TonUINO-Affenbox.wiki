@@ -1,5 +1,3 @@
-## Feature: Quiz 
-
 Ein weiteres simples Spiel auf Basis des Puzzles. Im Unterschied zum Puzzle wird hier ein Sound, aus einem im Modifire Tag hinterlegten Ordner, zufällig abgespielt. Das Ziel ist es das dazugehörige Puzzle- /Antwortteil aufzulegen.
 
 
