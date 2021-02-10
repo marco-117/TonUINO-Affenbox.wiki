@@ -1,15 +1,18 @@
-## Feature: Lautsprecherschalter
+## Feature: Speaker Switch
 
-Mit einer antiseriellen verschaltung zweier MOSFET, kann man über den Arduino gesteuert,den Lautsprecher Ein- und Ausschalten.
-In meinem Fork setzte ich das ein um zu Beginn den Lautsprecher auszuschalten. 
-Denkbar wäre auch den Lautsprecher für die Verwendung eines Kopfhörers.
+If you use the AiO you can skip this text, because the AiO has the possibility to turn off the amplifier on the DFPlayer.
 
+**For every other TonUNIO:**
 
-Bei der Wahl der MOSFET muss man auf einen möglichst geringen Widerstand achten.
+The DFPalyer has an issue, that i hated. Every time you turn it on it makes this annoying sound.
+For this Problem there is a solution. 
 
+With two MOSFET you can build a switch for your speaker to avoid the soundat the startup.
 
-Über das **#define SPEAKER_SWITCH** wird der Lautsprecherschalter im Programm ergänzt.
-Über die folgenden #defines wird die Hardware konfiguriert:
+A wiring diagram will be added soon!
 
+When you want to activate the software feature for this switch you have to activateand and configurate the following defines in the Configuration.h.
 
-- *#define SpeakerOnPin 8* //digital IO Pin
+`#define SPEAKER_SWITCH`
+
+`#define SpeakerOnPin 8 //digital IO Pin`
