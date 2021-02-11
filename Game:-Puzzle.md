@@ -1,6 +1,6 @@
 This game compares two RFID Tags and tells you if they fit.
 
-This game requires puzzle parts. A puzzle part is a single playback mode with some extra informations.
+This game requires [puzzle parts](https://github.com/marco-117/TonUINO/wiki/Playback-Mode:-Puzzle-Part). A puzzle part is a single playback mode with some extra informations.
 
 After the game starts, nothing happen until you put on the first puzzle part on the RFID reader. You hear the mp3 for the puzzle part and then the TonUINO waits for the next puzzle part.
 
